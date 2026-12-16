@@ -145,4 +145,4 @@ with tab2:
             st.bar_chart(df["quality"].value_counts().sort_index())
     else:
         st.info("File `winequality-red.csv` belum ditemukan di folder proyek.")
-    
+    st.caption("Kelompok 7 : Nama : Egidius Efendi Giawa Nim : (241011402653), Nama : Firma Naelun Tazila Nim : (241011400716), Nama : Muhammad Ferdi Rizqi Soleh Hansyah Nim : (241011401256)")
